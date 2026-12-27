@@ -1,0 +1,451 @@
+"C:\Program Files\Java\jdk-21.0.11\bin\java.exe" "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.1.3\lib\idea_rt.jar=64756:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.1.3\bin" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath C:\Users\mail2\IntelijWorkspace\cafe_inventory\out\production\cafe_inventory Main
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: Tea
+Price: 15
+Quantity: 20
+Tea Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: cofee
+Price: 20
+Quantity: 20
+cofee Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: samosa
+Price: 25
+Quantity: 20
+samosa Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: vadapav
+Price: 25
+Quantity: 20
+vadapav Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: magi
+Price: 45
+Quantity: 20
+magi Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 2
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: pasta
+Price: 60
+Quantity: 15
+pasta Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: dosa
+Price: 60
+Quantity: 20
+dosa Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: idli
+Price: 30
+Quantity: 20
+idli Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 2
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 15
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 3
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 15
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+Total stock value Rs 5300.0
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 4
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 15
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+Average price: Rs 35.0
+Rounded down: Rs 35
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: juice
+Price: 30
+Quantity: 20
+juice Added to Inventory
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 2
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 15
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+9. | juice | Rs 30.0 | qty 20
+----------------------------------------------------
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 6
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 15
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+9. | juice | Rs 30.0 | qty 20
+----------------------------------------------------
+Product number: 4
+Product number 4  is duplicated
+ Product list after a Duplicate  product
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 15
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+9. | juice | Rs 30.0 | qty 20
+----------------------------------------------------
+10. | vadapav (copy) | Rs 25.0 | qty 20
+----------------------------------------------------
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 1
+Name: sandwitch
+Price: 80
+Quantity: 20
+!!!!!-Inventory is full - maximum 10 products can be added-!!!!!
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 5
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 15
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+9. | juice | Rs 30.0 | qty 20
+----------------------------------------------------
+10. | vadapav (copy) | Rs 25.0 | qty 20
+----------------------------------------------------
+Product number: 6
+Quantity to add: 10
+Product number 6 Has been  Restocked by 10 Quantity
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 25
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+9. | juice | Rs 30.0 | qty 20
+----------------------------------------------------
+10. | vadapav (copy) | Rs 25.0 | qty 20
+----------------------------------------------------
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 5
+
+========= Product List =========
+----------------------------------------------------
+1. | Tea | Rs 15.0 | qty 20
+----------------------------------------------------
+2. | cofee | Rs 20.0 | qty 20
+----------------------------------------------------
+3. | samosa | Rs 25.0 | qty 20
+----------------------------------------------------
+4. | vadapav | Rs 25.0 | qty 20
+----------------------------------------------------
+5. | magi | Rs 45.0 | qty 20
+----------------------------------------------------
+6. | pasta | Rs 60.0 | qty 25
+----------------------------------------------------
+7. | dosa | Rs 60.0 | qty 20
+----------------------------------------------------
+8. | idli | Rs 30.0 | qty 20
+----------------------------------------------------
+9. | juice | Rs 30.0 | qty 20
+----------------------------------------------------
+10. | vadapav (copy) | Rs 25.0 | qty 20
+----------------------------------------------------
+Product number: 9
+Quantity to add: 0
+Invalid product number or restock quantity.
+
+--- Campus Cafe Inventory ---
+1. Add product
+2. Display all products
+3. Total stock value
+4. Average price
+5. Restock a product
+6. Duplicate a product
+0. Exit
+Choose: 0
+Goodbye!
+Products created in total: 10
+
+Process finished with exit code 0
